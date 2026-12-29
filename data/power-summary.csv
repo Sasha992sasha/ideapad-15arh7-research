@@ -1,0 +1,3 @@
+run,duration_s,samples,gpu_ops_s,cpu_blocks_s,cpu_mean_C,cpu_max_C,gpu_mean_C,gpu_max_C,cpu_fast_W,gpu_W,gpu_cap_W,cpu_MHz,gpu_MHz,cpu_use_pct,gpu_use_pct,cap_match_pct
+performance,300.3,924.0,293.15,498509.99,68.87,81.12,60.8,66.0,34.37,65.39,80.65,4218.41,2492.23,99.95,74.94,
+cap35,300.29,845.0,265.96,494776.19,70.64,75.0,59.74,66.0,34.42,55.11,80.55,4200.53,2485.47,99.95,68.88,89.47
